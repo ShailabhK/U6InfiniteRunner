@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 12d68a154e02b5045a1354ffc7dcd6c5
+timeCreated: 1558055441
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Circle/Circle Blue QuestionMark Button.prefab
+  uploadId: 327888

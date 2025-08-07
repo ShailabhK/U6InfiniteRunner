@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: f5cf5b7e1cc28764185e4557760a4af7
+timeCreated: 1558060097
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Square/Square Blue Lock Button.prefab
+  uploadId: 327888

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ef5240ee00a70a84cbde45b2efcc0d53
+timeCreated: 1558058095
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Circle/Circle Purple CheckMark Button.prefab
+  uploadId: 327888

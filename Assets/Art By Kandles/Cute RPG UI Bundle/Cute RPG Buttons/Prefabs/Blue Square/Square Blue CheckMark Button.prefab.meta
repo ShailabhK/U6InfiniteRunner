@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 69e4ef8973454214e809a76d349b8c32
+timeCreated: 1558060094
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Square/Square Blue CheckMark Button.prefab
+  uploadId: 327888

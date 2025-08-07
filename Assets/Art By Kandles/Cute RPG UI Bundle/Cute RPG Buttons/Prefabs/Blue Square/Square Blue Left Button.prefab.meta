@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6475cb3bcc97d8e47a12f5d1f90c9aac
+timeCreated: 1558059852
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Square/Square Blue Left Button.prefab
+  uploadId: 327888

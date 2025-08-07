@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 34b73f86c99dfa44da010e46e8620b81
+timeCreated: 1558052260
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Icons/Prefabs/Crown.prefab
+  uploadId: 327888

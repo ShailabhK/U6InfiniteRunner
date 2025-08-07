@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 83b0a4c94e5313c4fa5f73a8f7c4e6c0
+timeCreated: 1558063802
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Square/Square Purple Reload Button.prefab
+  uploadId: 327888

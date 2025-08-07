@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 647e66a5c602f2d42b4e0b35311d0ea1
+timeCreated: 1558056329
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Circle/Circle Green Navigation Button.prefab
+  uploadId: 327888

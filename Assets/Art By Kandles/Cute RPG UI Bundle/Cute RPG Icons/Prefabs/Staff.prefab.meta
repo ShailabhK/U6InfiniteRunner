@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: eb5e6ba91a2235947bf545d0b237130d
+timeCreated: 1558052202
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Icons/Prefabs/Staff.prefab
+  uploadId: 327888

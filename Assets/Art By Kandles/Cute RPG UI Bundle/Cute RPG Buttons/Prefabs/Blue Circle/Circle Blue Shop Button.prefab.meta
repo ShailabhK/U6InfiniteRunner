@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 003c8695d6de15a45a976cbc423f8f98
+timeCreated: 1558055385
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Circle/Circle Blue Shop Button.prefab
+  uploadId: 327888

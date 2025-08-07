@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 958798a9ca9a32946be840e15a9fd0de
+timeCreated: 1558052237
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Icons/Prefabs/Timer.prefab
+  uploadId: 327888

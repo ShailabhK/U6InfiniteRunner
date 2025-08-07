@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: fc969430ca6b7aa4d81fbeb6fd26b00a
+timeCreated: 1558056404
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Circle/Circle Green Trash Button.prefab
+  uploadId: 327888

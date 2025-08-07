@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 975e3d9ded0fcf94a80c93778870ee91
+timeCreated: 1558063805
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Square/Square Purple Close Button.prefab
+  uploadId: 327888

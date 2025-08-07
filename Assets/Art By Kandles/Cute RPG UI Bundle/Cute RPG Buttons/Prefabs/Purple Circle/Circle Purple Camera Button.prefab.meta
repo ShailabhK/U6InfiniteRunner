@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: cd0cce011256c2f489e8d46b90b039e4
+timeCreated: 1558058026
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Circle/Circle Purple Camera Button.prefab
+  uploadId: 327888

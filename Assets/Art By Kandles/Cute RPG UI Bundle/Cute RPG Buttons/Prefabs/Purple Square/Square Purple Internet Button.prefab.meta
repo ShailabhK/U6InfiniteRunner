@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 7274d5af0b9196644ad1e8dcf95ae37f
+timeCreated: 1558063789
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Square/Square Purple Internet Button.prefab
+  uploadId: 327888

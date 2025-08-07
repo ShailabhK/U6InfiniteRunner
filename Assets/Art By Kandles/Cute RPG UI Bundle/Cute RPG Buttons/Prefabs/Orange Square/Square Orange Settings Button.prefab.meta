@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 203bdff34d5155c4b95378ae92eae6b7
+timeCreated: 1558065033
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Orange
+    Square/Square Orange Settings Button.prefab
+  uploadId: 327888

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 309524f22657d314da7aebcdaba6109a
+timeCreated: 1558055435
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Circle/Circle Blue ZoomOut Button.prefab
+  uploadId: 327888

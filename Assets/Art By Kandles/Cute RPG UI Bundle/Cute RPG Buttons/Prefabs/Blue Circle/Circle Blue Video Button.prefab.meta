@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: b9b2d05abfa5db547bf0df180b2bd40e
+timeCreated: 1558055397
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Circle/Circle Blue Video Button.prefab
+  uploadId: 327888

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 72bd2e62b7324664e8f0fb9731ebefd7
+timeCreated: 1558052138
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Icons/Prefabs/Heart.prefab
+  uploadId: 327888

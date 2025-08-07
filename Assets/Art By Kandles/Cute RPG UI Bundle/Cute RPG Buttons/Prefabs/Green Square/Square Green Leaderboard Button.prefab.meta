@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: a0ab1306666e67e419a63361517d5854
+timeCreated: 1558062447
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Square/Square Green Leaderboard Button.prefab
+  uploadId: 327888

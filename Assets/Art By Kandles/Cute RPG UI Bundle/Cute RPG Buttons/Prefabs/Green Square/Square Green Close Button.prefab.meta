@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c980aba2125ce04469d9798d7dfc12e5
+timeCreated: 1558062501
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Square/Square Green Close Button.prefab
+  uploadId: 327888

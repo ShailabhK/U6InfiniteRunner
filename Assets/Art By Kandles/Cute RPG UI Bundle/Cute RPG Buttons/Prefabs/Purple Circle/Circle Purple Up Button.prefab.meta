@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 088b1c8aa89465648b325b3e954ad91a
+timeCreated: 1558058047
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Circle/Circle Purple Up Button.prefab
+  uploadId: 327888

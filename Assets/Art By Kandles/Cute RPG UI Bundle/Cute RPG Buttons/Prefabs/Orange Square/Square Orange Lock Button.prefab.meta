@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 7406af04c3bd8814885aef28bc9a6f64
+timeCreated: 1558065250
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Orange
+    Square/Square Orange Lock Button.prefab
+  uploadId: 327888

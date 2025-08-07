@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4b2f60b8419716c439fe2f9aef220c6e
+timeCreated: 1561683961
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG UI Kit/Prefabs/Menu_MainMenu.prefab
+  uploadId: 327888

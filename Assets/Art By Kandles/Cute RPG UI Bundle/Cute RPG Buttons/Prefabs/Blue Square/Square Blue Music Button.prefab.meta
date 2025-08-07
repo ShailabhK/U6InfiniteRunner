@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 069a0b1cadad5c749b0090603d4ba681
+timeCreated: 1558060079
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Square/Square Blue Music Button.prefab
+  uploadId: 327888

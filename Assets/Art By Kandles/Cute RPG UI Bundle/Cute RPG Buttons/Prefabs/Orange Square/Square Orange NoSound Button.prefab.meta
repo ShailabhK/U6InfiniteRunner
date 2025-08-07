@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: f3f7f2d6c60364548a5120a463a2eb61
+timeCreated: 1558065188
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Orange
+    Square/Square Orange NoSound Button.prefab
+  uploadId: 327888

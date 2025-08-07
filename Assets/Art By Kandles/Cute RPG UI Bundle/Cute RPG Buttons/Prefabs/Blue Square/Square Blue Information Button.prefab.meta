@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6bb7d514165de2b428ca40ff8f0233fe
+timeCreated: 1558059814
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Square/Square Blue Information Button.prefab
+  uploadId: 327888

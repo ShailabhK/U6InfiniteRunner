@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ea9f3dd4fd20c924f9cad85a0c761798
+timeCreated: 1558063760
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Square/Square Purple Menu Button.prefab
+  uploadId: 327888

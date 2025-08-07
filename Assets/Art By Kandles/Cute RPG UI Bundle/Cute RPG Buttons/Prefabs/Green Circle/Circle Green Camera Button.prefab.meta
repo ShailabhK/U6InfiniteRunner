@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6cd6ab2376778cd44aa70cc8c70df03b
+timeCreated: 1558056346
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Circle/Circle Green Camera Button.prefab
+  uploadId: 327888

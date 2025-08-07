@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: d9937821e5694bb42b2ead999e6166cf
+timeCreated: 1558055480
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Circle/Circle Blue Lock Button.prefab
+  uploadId: 327888

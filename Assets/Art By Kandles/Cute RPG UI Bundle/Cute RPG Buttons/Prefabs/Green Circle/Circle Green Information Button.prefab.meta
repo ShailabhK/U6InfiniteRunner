@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 964d2c037ec852b4eb5b95e8f0ff1292
+timeCreated: 1558056325
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Circle/Circle Green Information Button.prefab
+  uploadId: 327888

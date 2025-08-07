@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 2d39b881ab26e1f428eb6fcdf0b8880f
+timeCreated: 1558062490
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Square/Square Green Internet Button.prefab
+  uploadId: 327888

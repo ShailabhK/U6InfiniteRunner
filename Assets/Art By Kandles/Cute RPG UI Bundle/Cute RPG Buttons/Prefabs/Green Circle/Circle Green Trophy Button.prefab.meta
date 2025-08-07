@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 8c96b4b6d7199754b916a084c0620d3a
+timeCreated: 1558056320
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Green
+    Circle/Circle Green Trophy Button.prefab
+  uploadId: 327888

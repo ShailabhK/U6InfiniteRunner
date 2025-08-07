@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 19bd3e82073701b4b862fa7f60d52d80
+timeCreated: 1558063778
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Purple
+    Square/Square Purple Mail Button.prefab
+  uploadId: 327888

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: dd8bc65058d24a244bc5d84f109618b9
+timeCreated: 1558052319
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Icons/Prefabs/Goblet.prefab
+  uploadId: 327888

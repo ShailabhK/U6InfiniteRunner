@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c1164b54c4a392e4895cb316148ae668
+timeCreated: 1558060086
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 151065
+  packageName: Cute RPG UI Kit
+  packageVersion: 1.12
+  assetPath: Assets/Art By Kandles/Cute RPG UI Bundle/Cute RPG Buttons/Prefabs/Blue
+    Square/Square Blue GameController Button.prefab
+  uploadId: 327888
